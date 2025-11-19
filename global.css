@@ -1,0 +1,35 @@
+*::before,
+*::after {
+box-sizing: border-box;
+border-width: 0;
+border-style: solid;
+border-color: #e5e7eb;
+}
+
+:root {
+color-scheme: light dark;
+
+--primary-color-light: #ffffff;
+--border-color-light: rgba(0, 0, 0, 0.1);
+--body-color-light: #ffffff;
+--active-nav-menu-btn-color-light: rgb(239, 239, 239);
+--text-color-light: black;
+
+--primary-color-dark: #ffffff;
+--border-color-dark: rgba(255, 255, 255, 0.1);
+--body-color-dark: rgb(21, 21, 21);
+--active-nav-menu-btn-color-dark: rgb(239, 239, 239);
+--text-color-dark: rgb(216, 216, 216);
+
+--primary-color: var(--primary-color-light);
+--border-color: var(--border-color-light);
+--body-color: var(--body-color-light);
+--active-nav-menu-btn-color: var(--active-nav-menu-btn-color-light);
+--text-color: var(--text-color-light);
+
+--max-width-page: 80rem;
+--border-radius: 8px;
+--button-background: #fff;
+--error-color: red;
+--container-size: 400px; 
+}
